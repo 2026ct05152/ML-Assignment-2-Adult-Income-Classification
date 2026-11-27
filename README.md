@@ -44,7 +44,7 @@ The target distribution is approximately **75.91%** for `<=50K` and **24.09%** f
 
 ## 3. GitHub Repository Link
 
-**Repository:** [ML-Assignment-2-Adult-Income-Classification](https://github.com/2026ct05152/ML-Assignment-2-Adult-Income-Classification)
+**Repository:** [https://github.com/2026ct05152/ML-Assignment-2-Adult-Income-Classification](https://github.com/2026ct05152/ML-Assignment-2-Adult-Income-Classification)
 
 ## 4. Data Preprocessing
 
@@ -143,38 +143,35 @@ The following visualizations compare the performance of all five classification 
 
 ```text
 ML-Assignment-2-Adult-Income-Classification/
-│
-├── README.md
-├── requirements.txt
-├── MLAssignment_2_2026CT05152.ipynb
-├── test_data.csv
-├── model_comparison.csv
-│
-├── model/
-│   ├── Logistic_Regression.py
-│   ├── Decision_Tree.py
-│   ├── KNN.py
-│   ├── Naive_Bayes.py
-│   ├── Random_Forest.py
-│   ├── Logistic_Regression.pkl
-│   ├── Decision_Tree.pkl
-│   ├── KNN.pkl
-│   ├── Naive_Bayes.pkl
-│   ├── Random_Forest.pkl
-│   └── preprocessor.pkl
-│
-└── Graphs/
-    ├── metric_comparison.png
-    └── roc_comparison.png
+- README.md
+- requirements.txt
+- MLAssignment_2_2026CT05152.ipynb
+- test_data.csv
+- model_comparison.csv
+- model/
+  - Logistic_Regression.py
+  - Decision_Tree.py
+  - KNN.py
+  - Naive_Bayes.py
+  - Random_Forest.py
+  - Logistic_Regression.pkl
+  - Decision_Tree.pkl
+  - KNN.pkl
+  - Naive_Bayes.pkl
+  - Random_Forest.pkl
+  - preprocessor.pkl
+- Graphs/
+  - metric_comparison.png
+  - roc_comparison.png
+- Screenshots/
+  - virtual_lab_dataset_inspection.jpeg
+  - virtual_lab_roc_comparison.jpeg
 ```
 
 ## 7. Execution Instructions
 
 1. Clone or download the GitHub repository.
-2. Install the required Python packages:
-   ```bash
-   pip install -r requirements.txt
-   ```
+2. Install the required Python packages using `pip install -r requirements.txt`.
 3. Place the `adult.csv` dataset in the location expected by the notebook.
 4. Open `MLAssignment_2_2026CT05152.ipynb` in Jupyter Notebook or Google Colab.
 5. Run all notebook cells in sequence.
@@ -194,3 +191,15 @@ matplotlib
 seaborn
 joblib
 ```
+
+## 9. BITS Virtual Lab Execution Screenshots
+
+The following screenshots show the assignment notebook being executed in the BITS Virtual Lab environment.
+
+### Dataset inspection
+
+![BITS Virtual Lab – Dataset inspection](Screenshots/virtual_lab_dataset_inspection.jpeg)
+
+### ROC curve comparison
+
+![BITS Virtual Lab – ROC curve comparison](Screenshots/virtual_lab_roc_comparison.jpeg)
